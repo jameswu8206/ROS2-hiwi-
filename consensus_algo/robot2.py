@@ -39,7 +39,7 @@ class Robot2(Node):
         else:
             self.dist_list.append(msg.dist)
             self.received_4=1
-        if self.received_1==1 & self.received_3==1 and self.received_4==1:
+        if self.received_1==1 and self.received_3==1 and self.received_4==1:
             self.get_logger().info(f'current_min:{min(self.dist_list)}')
             self.iteration+=1
             self.pub_info()
