@@ -35,9 +35,6 @@ ros2 run <pkg> robot2
 ...
 ```
 
-## `system level programming/`
-Separate C exercises from a systems-programming course: a mini shell with background jobs (`mish.c`), directory walker (`printdir.c`), string utilities, and interrupt-driven microcontroller programs (traffic light, LED, snake game).
-
 ## Skills shown
 
-`ROS 2 (rclpy)` · `Publish/subscribe design` · `Distributed consensus` · `Multi-agent systems` · `Custom ROS messages` · `Linux` · `C`
+`ROS 2 (rclpy)` · `Publish/subscribe design` · `Distributed consensus` · `Multi-agent systems` · `Custom ROS messages` · `Linux`
